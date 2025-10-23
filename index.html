@@ -1,0 +1,214 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Planificación de Diseño Web — Sitio Responsive</title>
+  <meta name="description" content="Sitio demostrativo con HTML5 semántico, Flexbox, CSS Grid, responsive y buenas prácticas de accesibilidad." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <!-- Encabezado -->
+  <header class="header" role="banner">
+    <div class="container header__bar">
+      <div class="brand">
+        <img class="brand__logo" src="./assets/icons/logo.svg" alt="Logo del sitio" width="40" height="40" />
+        <span class="brand__name">Planificación Web</span>
+      </div>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">☰</button>
+
+      <nav id="nav" class="nav" aria-label="Navegación principal">
+        <ul class="nav__list">
+          <li><a href="#planificacion">Planificación</a></li>
+          <li><a href="#estructura">HTML5</a></li>
+          <li><a href="#estilos">CSS3</a></li>
+          <li><a href="#layout">Flex & Grid</a></li>
+          <li><a href="#responsive">Responsive</a></li>
+          <li><a href="#pruebas">Pruebas</a></li>
+          <li><a href="#documentacion">Docs</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>Diseño responsivo con semántica, accesibilidad y rendimiento</h1>
+          <p>Arquitectura clara (encabezado, contenido, sidebars, pie), navegación usable, tipografía legible y layout adaptable con Flexbox y CSS Grid.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#estructura">Ver estructura</a>
+            <a class="btn" href="#documentacion">Documentación</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <img loading="lazy" src="./assets/img/hero-illustration.svg" alt="Esquema de layout con áreas: header, main, sidebars y footer" />
+        </figure>
+      </div>
+    </section>
+  </header>
+
+  <!-- Contenido principal con doble aside (Grid) -->
+  <main id="main" class="container layout" role="main">
+    <!-- Aside izquierdo -->
+    <aside class="sidebar" aria-label="Navegación secundaria">
+      <section class="card reveal">
+        <h2>Guías útiles</h2>
+        <ul class="list">
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Web/HTML">HTML — MDN</a></li>
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Web/CSS">CSS — MDN</a></li>
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Grids">CSS Grid — MDN</a></li>
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Flexbox">Flexbox — MDN</a></li>
+        </ul>
+      </section>
+
+      <section class="card reveal">
+        <h2>Paleta & Tipografía</h2>
+        <p>Inter como fuente base, escala modular de tamaños y contraste AA.</p>
+        <div class="swatches">
+          <span class="swatch swatch--brand" title="Brand"></span>
+          <span class="swatch swatch--accent" title="Accent"></span>
+          <span class="swatch swatch--panel" title="Panel"></span>
+        </div>
+      </section>
+    </aside>
+
+    <!-- Contenido central -->
+    <section class="content">
+      <!-- Planificación -->
+      <article id="planificacion" class="block reveal">
+        <h2>Planificación del diseño</h2>
+        <ul>
+          <li>Estructura general: encabezado, contenido, secciones laterales, pie de página.</li>
+          <li>Navegación: menú principal + navegación secundaria.</li>
+          <li>Contenido visual: hero, tarjetas informativas y galería.</li>
+        </ul>
+      </article>
+
+      <!-- Estructura HTML5 -->
+      <article id="estructura" class="block reveal">
+        <h2>Estructura HTML5</h2>
+        <p>Se emplean etiquetas semánticas (header, nav, main, section, article, aside, footer) con jerarquía de títulos, listas, enlaces e imágenes con <code>alt</code>.</p>
+        <div class="grid grid--cards">
+          <div class="card">
+            <h3>Jerarquía</h3>
+            <p><code>h1</code> para la página; <code>h2</code> para secciones; <code>h3</code> para subsecciones.</p>
+          </div>
+          <div class="card">
+            <h3>Enlaces descriptivos</h3>
+            <p>Texto que indica destino y propósito; <em>focus visible</em> y navegación por teclado.</p>
+          </div>
+          <div class="card">
+            <h3>Imágenes accesibles</h3>
+            <p>Atributo <code>alt</code> significativo; <code>loading="lazy"</code> para rendimiento.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Estilos CSS -->
+      <article id="estilos" class="block reveal">
+        <h2>Estilos básicos con CSS3</h2>
+        <p>Variables de color, tipografía base, espaciado consistente y componentes reutilizables (botones, tarjetas, badges).</p>
+        <ul class="list list--inline">
+          <li><span class="badge">Variables</span></li>
+          <li><span class="badge">Tokens</span></li>
+          <li><span class="badge">Componentes</span></li>
+        </ul>
+      </article>
+
+      <!-- Flexbox & Grid -->
+      <article id="layout" class="block reveal">
+        <h2>Diseño con Flexbox y Grid</h2>
+        <p>Header y navegación con Flexbox; rejillas de 12 columnas en el contenido; galerías con Grid auto-fit.</p>
+        <div class="grid-demo">
+          <div class="demo">A</div><div class="demo">B</div><div class="demo">C</div><div class="demo">D</div>
+        </div>
+      </article>
+
+      <!-- Responsive -->
+      <article id="responsive" class="block reveal">
+        <h2>Adaptabilidad y responsividad</h2>
+        <p>Media queries para 1200/992/768/480px, menú móvil accesible y layouts fluidos.</p>
+        <figure class="figure">
+          <img loading="lazy" src="./assets/img/responsive-sketch.svg" alt="Esquema de puntos de quiebre y reflujo del contenido" />
+          <figcaption>Puntos de corte aplicados: 1200, 992, 768 y 480 px.</figcaption>
+        </figure>
+      </article>
+
+      <!-- Galería (Grid responsiva) -->
+      <article class="block reveal">
+        <h2>Galería</h2>
+        <div class="grid-gallery">
+          <img loading="lazy" src="./assets/img/gal-1.svg" alt="Miniatura 1" />
+          <img loading="lazy" src="./assets/img/gal-2.svg" alt="Miniatura 2" />
+          <img loading="lazy" src="./assets/img/gal-3.svg" alt="Miniatura 3" />
+          <img loading="lazy" src="./assets/img/gal-4.svg" alt="Miniatura 4" />
+        </div>
+      </article>
+
+      <!-- Pruebas -->
+      <article id="pruebas" class="block reveal">
+        <h2>Pruebas y ajustes</h2>
+        <ul>
+          <li>Consistencia de estilos y espaciados.</li>
+          <li>Validación de enlaces e imágenes.</li>
+          <li>Foco visible y navegación por teclado.</li>
+        </ul>
+        <button id="testBtn" class="btn">Probar interacción</button>
+        <p id="testMsg" role="status" class="visually-hidden">Esperando interacción…</p>
+      </article>
+
+      <!-- Documentación -->
+      <article id="documentacion" class="block reveal">
+        <h2>Documentación y entrega</h2>
+        <p>Incluye <code>docs/ENTREGA.md</code> y <code>docs/PRUEBAS.md</code> con checklist de validación y capturas.</p>
+      </article>
+    </section>
+
+    <!-- Aside derecho -->
+    <aside class="sidebar" aria-label="Información">
+      <section class="card reveal">
+        <h2>Estado</h2>
+        <ul class="status">
+          <li>Semántica HTML5: ✔</li>
+          <li>Flexbox: ✔</li>
+          <li>Grid 12 columnas: ✔</li>
+          <li>Responsive: ✔</li>
+          <li>Accesibilidad básica: ✔</li>
+        </ul>
+      </section>
+
+      <section class="card reveal">
+        <h2>Contacto</h2>
+        <address><a href="mailto:tu-correo@ejemplo.com">tu-correo@ejemplo.com</a></address>
+      </section>
+    </aside>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__grid">
+      <div>
+        <strong>Planificación Web</strong>
+        <p class="muted">Proyecto demostrativo de buenas prácticas.</p>
+      </div>
+      <nav aria-label="Enlaces legales">
+        <ul class="list">
+          <li><a href="#">Privacidad</a></li>
+          <li><a href="#">Términos</a></li>
+        </ul>
+      </nav>
+      <p class="muted">© 2025</p>
+    </div>
+  </footer>
+
+  <button id="toTop" class="to-top" aria-label="Volver arriba">↑</button>
+  <script src="./assets/js/script.js" defer></script>
+</body>
+</html>

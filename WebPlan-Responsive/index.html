@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Planificación de Diseño Web | Demo Responsive</title>
+  <meta name="description" content="Página de ejemplo con HTML5 semántico, Flexbox, CSS Grid y responsive."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="./assets/img/logo.svg" alt="Logo del sitio" class="logo" />
+      <h1>Diseño Web — Planificación y Maquetación</h1>
+    </div>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú">
+      ☰
+    </button>
+
+    <nav id="nav" class="site-nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#planificacion">Planificación</a></li>
+        <li><a href="#estructura">Estructura HTML5</a></li>
+        <li><a href="#estilos">Estilos CSS3</a></li>
+        <li><a href="#layout">Flexbox & Grid</a></li>
+        <li><a href="#responsive">Responsive</a></li>
+        <li><a href="#pruebas">Pruebas</a></li>
+        <li><a href="#documentacion">Documentación</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido" class="layout">
+    <aside class="sidebar left" aria-label="Sección lateral">
+      <section class="card">
+        <h2>Recursos</h2>
+        <ul>
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Web/HTML">HTML MDN</a></li>
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Web/CSS">CSS MDN</a></li>
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Grids">CSS Grid</a></li>
+          <li><a target="_blank" rel="noopener" href="https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Flexbox">Flexbox</a></li>
+        </ul>
+      </section>
+    </aside>
+
+    <section class="main-content">
+      <article id="planificacion" class="block">
+        <h2>Planificación del diseño</h2>
+        <p>Se define la estructura general: encabezado, contenido principal, secciones laterales y pie de página.</p>
+      </article>
+
+      <article id="estructura" class="block">
+        <h2>Estructura HTML5</h2>
+        <p>Se usan etiquetas semánticas para organizar el contenido y mejorar accesibilidad.</p>
+      </article>
+
+      <article id="estilos" class="block">
+        <h2>Estilos básicos con CSS3</h2>
+        <p>Variables de color, tipografía Inter, márgenes y padding.</p>
+      </article>
+
+      <article id="layout" class="block">
+        <h2>Diseño con Flexbox y Grid</h2>
+        <div class="grid-demo">
+          <div class="demo-item">A</div>
+          <div class="demo-item">B</div>
+          <div class="demo-item">C</div>
+          <div class="demo-item">D</div>
+        </div>
+      </article>
+
+      <article id="responsive" class="block">
+        <h2>Adaptabilidad y responsividad</h2>
+        <p>Media queries para móviles, tabletas y escritorios.</p>
+      </article>
+
+      <article id="pruebas" class="block">
+        <h2>Pruebas y ajustes finales</h2>
+        <button id="testBtn" class="btn">Probar interacción</button>
+        <p id="testMsg" role="status" class="visually-hidden">Interacción pendiente…</p>
+      </article>
+
+      <article id="documentacion" class="block">
+        <h2>Documentación y entrega</h2>
+        <p>Se incluye docs/ENTREGA.md con estructura, decisiones y técnicas aplicadas.</p>
+      </article>
+    </section>
+
+    <aside class="sidebar right" aria-label="Sección lateral">
+      <section class="card">
+        <h2>Estado</h2>
+        <ul class="status">
+          <li>HTML5 ✔</li>
+          <li>Flexbox ✔</li>
+          <li>Grid ✔</li>
+          <li>Responsive ✔</li>
+        </ul>
+      </section>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 — Proyecto de maquetación responsive.</small>
+  </footer>
+
+  <script src="./assets/js/script.js" defer></script>
+</body>
+</html>
